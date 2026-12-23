@@ -1,0 +1,10 @@
+model,experiment,outcome,n,estimate,lower95,upper95,unit,p_raw,p_holm9
+DeepSeek,public_reason,reason_minus_label_individual_accuracy,120,3.888888888888889,1.388888888888889,6.666666666666667,percentage points,0.00557708740234375,0.0334625244140625
+DeepSeek,return_path,actual_minus_yoked_retention,100,-1.0,-7.000000000000001,5.0,percentage points,1.0,1.0
+DeepSeek,team_payoff,facts_minus_labels_net_points,48,3.7916666666666665,2.625,5.0625,net points,9.99990000099999e-06,8.999910000899992e-05
+GLM,public_reason,reason_minus_label_individual_accuracy,120,3.0555555555555562,-2.5000000000000004,8.618055555555456,percentage points,0.33982660173398266,1.0
+GLM,return_path,actual_minus_yoked_retention,100,-1.0,-8.0,5.0,percentage points,1.0,1.0
+GLM,team_payoff,facts_minus_labels_net_points,48,2.5625,1.6458333333333333,3.53125,net points,9.99990000099999e-06,8.999910000899992e-05
+MiniMax,public_reason,reason_minus_label_individual_accuracy,120,1.1111111111111116,-2.2222222222222223,4.444444444444445,percentage points,0.6395036049639503,1.0
+MiniMax,return_path,actual_minus_yoked_retention,100,-2.0,-7.000000000000001,3.0,percentage points,0.6875,1.0
+MiniMax,team_payoff,facts_minus_labels_net_points,48,2.1354166666666665,1.3541666666666667,2.9791666666666665,net points,1.999980000199998e-05,0.00013999860001399987
