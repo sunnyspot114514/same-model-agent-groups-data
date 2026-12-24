@@ -19,3 +19,13 @@ This is an incremental release, not a complete reproduction package. Files have 
 ## 中文说明
 
 本目录是原始投稿数据之外的增量研究档案，包含三代实验预分析计划与设计代码、历史探索报告、数值表格及部分统计分析代码。历史实验与正式论文结果必须分开解释，重复报告不能视为独立复现。保留负面结果和实验修订记录。目前尚未完成完整执行框架、原始轨迹脱敏、依赖整理和端到端复现验证。
+
+## Extended source and documentation index
+
+- [Formal experiment runners and rebuttal implementations](experiments/)
+- [Formal analysis, audit and export scripts](scripts/aamas2027_setup/)
+- [Regression tests](tests/)
+- [Formal numerical outputs and diagnostics](results/)
+- [Original artifact documentation](paper/aamas2027_v3/ARTIFACT_README.md), [data sheet](paper/aamas2027_v3/DATASHEET.md), [source and rights notice](paper/aamas2027_v3/NOTICE.md), [AI assistance disclosure](paper/aamas2027_v3/AI_ASSISTANCE.md)
+
+The historical runtime is under `historical/code/`. The rebuttal MiniMax transport uses the `MINIMAX_BASE_URL` environment variable instead of the archived hard-coded endpoint. Original artifact instructions refer to files that may not yet be included here; do not interpret their presence as successful reproduction of this release.
