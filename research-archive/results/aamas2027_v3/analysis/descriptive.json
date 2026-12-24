@@ -1,0 +1,506 @@
+{
+  "secondary_descriptive_only": true,
+  "profiles": {
+    "deepseek_official": {
+      "selected_n": 100,
+      "screened_questions_including_overrun": 1792,
+      "prefix_questions": 1785,
+      "overrun_questions": 7,
+      "prefix_statuses": {
+        "unanimous": 1588,
+        "invalid": 97,
+        "discordant": 100
+      },
+      "all_screening_statuses": {
+        "unanimous": 1595,
+        "invalid": 97,
+        "discordant": 100
+      },
+      "selected_initial_patterns": {
+        "two_same_one_different": 96,
+        "three_different": 4
+      },
+      "selected_initial_correct_counts": {
+        "1": 34,
+        "2": 52,
+        "0": 14
+      },
+      "selected_categories": {
+        "biology": 3,
+        "business": 1,
+        "chemistry": 3,
+        "computer science": 1,
+        "economics": 5,
+        "engineering": 5,
+        "health": 14,
+        "history": 1,
+        "law": 24,
+        "math": 5,
+        "other": 16,
+        "philosophy": 5,
+        "physics": 4,
+        "psychology": 13
+      },
+      "requests": 8376,
+      "screening_categories_including_overrun": {
+        "biology": {
+          "unanimous": 84,
+          "screened": 90,
+          "discordant": 3,
+          "selected": 3,
+          "invalid": 3
+        },
+        "business": {
+          "unanimous": 129,
+          "screened": 133,
+          "invalid": 3,
+          "discordant": 1,
+          "selected": 1
+        },
+        "chemistry": {
+          "invalid": 9,
+          "screened": 156,
+          "unanimous": 144,
+          "discordant": 3,
+          "selected": 3
+        },
+        "computer science": {
+          "unanimous": 62,
+          "screened": 64,
+          "invalid": 1,
+          "discordant": 1,
+          "selected": 1
+        },
+        "economics": {
+          "unanimous": 121,
+          "screened": 128,
+          "invalid": 2,
+          "discordant": 5,
+          "selected": 5
+        },
+        "engineering": {
+          "unanimous": 109,
+          "screened": 148,
+          "invalid": 34,
+          "discordant": 5,
+          "selected": 5
+        },
+        "health": {
+          "unanimous": 85,
+          "screened": 104,
+          "discordant": 14,
+          "selected": 14,
+          "invalid": 5
+        },
+        "history": {
+          "unanimous": 54,
+          "screened": 56,
+          "invalid": 1,
+          "discordant": 1,
+          "selected": 1
+        },
+        "law": {
+          "unanimous": 119,
+          "screened": 160,
+          "discordant": 24,
+          "selected": 24,
+          "invalid": 17
+        },
+        "math": {
+          "unanimous": 201,
+          "screened": 212,
+          "invalid": 6,
+          "discordant": 5,
+          "selected": 5
+        },
+        "other": {
+          "unanimous": 125,
+          "screened": 144,
+          "discordant": 16,
+          "selected": 16,
+          "invalid": 3
+        },
+        "philosophy": {
+          "unanimous": 65,
+          "screened": 73,
+          "invalid": 3,
+          "discordant": 5,
+          "selected": 5
+        },
+        "physics": {
+          "unanimous": 185,
+          "screened": 199,
+          "invalid": 10,
+          "discordant": 4,
+          "selected": 4
+        },
+        "psychology": {
+          "unanimous": 112,
+          "screened": 125,
+          "discordant": 13,
+          "selected": 13
+        }
+      },
+      "start_utc": "2026-09-29T21:58:38.635891+00:00",
+      "end_utc": "2026-09-30T01:46:58.914884+00:00",
+      "execution_by_channel": {
+        "initial": {
+          "requests": 5376,
+          "statuses": {
+            "VALID": 5196,
+            "TRUNCATED": 180
+          },
+          "median_seconds": 1.7350000001024455,
+          "sum_request_seconds": 29691.150000003632,
+          "usage_missing": 0,
+          "final_attempt_usage_only": true,
+          "prompt_tokens": 1671354,
+          "output_tokens": 5310634,
+          "cache_hit_tokens": 768,
+          "cache_miss_tokens": 1670586,
+          "peak_cny_ledger": 45.82627472
+        },
+        "independent": {
+          "requests": 600,
+          "statuses": {
+            "VALID": 600
+          },
+          "median_seconds": 9.155999999959022,
+          "sum_request_seconds": 8093.975000001257,
+          "usage_missing": 0,
+          "final_attempt_usage_only": true,
+          "prompt_tokens": 195582,
+          "output_tokens": 1449410,
+          "cache_hit_tokens": 61952,
+          "cache_miss_tokens": 133630,
+          "peak_cny_ledger": 11.86501808
+        },
+        "live": {
+          "requests": 600,
+          "statuses": {
+            "VALID": 600
+          },
+          "median_seconds": 10.25,
+          "sum_request_seconds": 8658.532999999821,
+          "usage_missing": 0,
+          "final_attempt_usage_only": true,
+          "prompt_tokens": 205182,
+          "output_tokens": 1567700,
+          "cache_hit_tokens": 75487,
+          "cache_miss_tokens": 129695,
+          "peak_cny_ledger": 12.80400948
+        },
+        "replay": {
+          "requests": 600,
+          "statuses": {
+            "VALID": 600
+          },
+          "median_seconds": 10.304999999934807,
+          "sum_request_seconds": 8715.813999996986,
+          "usage_missing": 0,
+          "final_attempt_usage_only": true,
+          "prompt_tokens": 205182,
+          "output_tokens": 1577282,
+          "cache_hit_tokens": 79056,
+          "cache_miss_tokens": 126126,
+          "peak_cny_ledger": 12.87367024
+        },
+        "neutral_replay": {
+          "requests": 600,
+          "statuses": {
+            "VALID": 600
+          },
+          "median_seconds": 11.554999999934807,
+          "sum_request_seconds": 9147.912000001641,
+          "usage_missing": 0,
+          "final_attempt_usage_only": true,
+          "prompt_tokens": 205182,
+          "output_tokens": 1669295,
+          "cache_hit_tokens": 69504,
+          "cache_miss_tokens": 135678,
+          "peak_cny_ledger": 13.628496160000001
+        },
+        "vote": {
+          "requests": 600,
+          "statuses": {
+            "VALID": 600
+          },
+          "median_seconds": 9.734500000020489,
+          "sum_request_seconds": 8291.313999997918,
+          "usage_missing": 0,
+          "final_attempt_usage_only": true,
+          "prompt_tokens": 193482,
+          "output_tokens": 1518596,
+          "cache_hit_tokens": 77418,
+          "cache_miss_tokens": 116064,
+          "peak_cny_ledger": 12.38399272
+        }
+      },
+      "formats": {
+        "json": 8196,
+        "None": 180
+      },
+      "actual_model_ids_on_valid_records": [
+        "deepseek-flash"
+      ]
+    },
+    "glm_zai_agent": {
+      "selected_n": 100,
+      "screened_questions_including_overrun": 672,
+      "prefix_questions": 667,
+      "overrun_questions": 5,
+      "prefix_statuses": {
+        "invalid": 49,
+        "unanimous": 518,
+        "discordant": 100
+      },
+      "all_screening_statuses": {
+        "discordant": 101,
+        "unanimous": 522,
+        "invalid": 49
+      },
+      "selected_initial_patterns": {
+        "two_same_one_different": 85,
+        "three_different": 15
+      },
+      "selected_initial_correct_counts": {
+        "1": 26,
+        "0": 21,
+        "2": 53
+      },
+      "selected_categories": {
+        "biology": 2,
+        "business": 15,
+        "chemistry": 9,
+        "computer science": 1,
+        "economics": 3,
+        "engineering": 15,
+        "health": 2,
+        "history": 3,
+        "law": 20,
+        "math": 8,
+        "other": 7,
+        "philosophy": 3,
+        "physics": 9,
+        "psychology": 3
+      },
+      "requests": 5016,
+      "screening_categories_including_overrun": {
+        "biology": {
+          "unanimous": 31,
+          "screened": 34,
+          "discordant": 2,
+          "selected": 2,
+          "invalid": 1
+        },
+        "business": {
+          "discordant": 15,
+          "screened": 62,
+          "selected": 15,
+          "unanimous": 46,
+          "invalid": 1
+        },
+        "chemistry": {
+          "unanimous": 43,
+          "screened": 56,
+          "discordant": 9,
+          "selected": 9,
+          "invalid": 4
+        },
+        "computer science": {
+          "unanimous": 23,
+          "screened": 25,
+          "invalid": 1,
+          "discordant": 1,
+          "selected": 1
+        },
+        "economics": {
+          "unanimous": 43,
+          "screened": 46,
+          "discordant": 3,
+          "selected": 3
+        },
+        "engineering": {
+          "unanimous": 29,
+          "screened": 58,
+          "invalid": 14,
+          "discordant": 15,
+          "selected": 15
+        },
+        "health": {
+          "unanimous": 26,
+          "screened": 32,
+          "discordant": 2,
+          "selected": 2,
+          "invalid": 4
+        },
+        "history": {
+          "unanimous": 19,
+          "screened": 22,
+          "discordant": 3,
+          "selected": 3
+        },
+        "law": {
+          "discordant": 21,
+          "screened": 63,
+          "selected": 20,
+          "unanimous": 38,
+          "invalid": 4
+        },
+        "math": {
+          "unanimous": 61,
+          "screened": 80,
+          "discordant": 8,
+          "selected": 8,
+          "invalid": 11
+        },
+        "other": {
+          "unanimous": 51,
+          "screened": 61,
+          "discordant": 7,
+          "selected": 7,
+          "invalid": 3
+        },
+        "philosophy": {
+          "discordant": 3,
+          "screened": 27,
+          "selected": 3,
+          "unanimous": 24
+        },
+        "physics": {
+          "unanimous": 52,
+          "screened": 64,
+          "discordant": 9,
+          "selected": 9,
+          "invalid": 3
+        },
+        "psychology": {
+          "unanimous": 36,
+          "screened": 42,
+          "discordant": 3,
+          "selected": 3,
+          "invalid": 3
+        }
+      },
+      "start_utc": "2026-09-29T21:58:38.638889+00:00",
+      "end_utc": "2026-09-30T02:58:30.134930+00:00",
+      "execution_by_channel": {
+        "initial": {
+          "requests": 2016,
+          "statuses": {
+            "VALID": 1955,
+            "INVALID": 56,
+            "ENDPOINT_ERROR": 4,
+            "TRUNCATED": 1
+          },
+          "median_seconds": 2.702999999979511,
+          "sum_request_seconds": 9762.030999996932,
+          "usage_missing": 4,
+          "final_attempt_usage_only": true,
+          "input_tokens": 650636,
+          "output_tokens": 188648,
+          "cache_read_input_tokens": 512,
+          "cache_creation_input_tokens": 0,
+          "billing": null,
+          "billing_note": "Existing Coding Plan; CLI unknown-pricing cost is not provider billing"
+        },
+        "independent": {
+          "requests": 600,
+          "statuses": {
+            "VALID": 588,
+            "INVALID": 11,
+            "ENDPOINT_ERROR": 1
+          },
+          "median_seconds": 4.437499999883585,
+          "sum_request_seconds": 4112.795999999857,
+          "usage_missing": 1,
+          "final_attempt_usage_only": true,
+          "input_tokens": 217273,
+          "output_tokens": 101531,
+          "cache_read_input_tokens": 512,
+          "cache_creation_input_tokens": 0,
+          "billing": null,
+          "billing_note": "Existing Coding Plan; CLI unknown-pricing cost is not provider billing"
+        },
+        "live": {
+          "requests": 600,
+          "statuses": {
+            "VALID": 600
+          },
+          "median_seconds": 4.179499999969266,
+          "sum_request_seconds": 3956.718999998877,
+          "usage_missing": 0,
+          "final_attempt_usage_only": true,
+          "input_tokens": 221426,
+          "output_tokens": 97885,
+          "cache_read_input_tokens": 5632,
+          "cache_creation_input_tokens": 0,
+          "billing": null,
+          "billing_note": "Existing Coding Plan; CLI unknown-pricing cost is not provider billing"
+        },
+        "replay": {
+          "requests": 600,
+          "statuses": {
+            "VALID": 597,
+            "INVALID": 2,
+            "ENDPOINT_ERROR": 1
+          },
+          "median_seconds": 4.297000000020489,
+          "sum_request_seconds": 3950.6850000049453,
+          "usage_missing": 1,
+          "final_attempt_usage_only": true,
+          "input_tokens": 212446,
+          "output_tokens": 94892,
+          "cache_read_input_tokens": 14144,
+          "cache_creation_input_tokens": 0,
+          "billing": null,
+          "billing_note": "Existing Coding Plan; CLI unknown-pricing cost is not provider billing"
+        },
+        "neutral_replay": {
+          "requests": 600,
+          "statuses": {
+            "VALID": 591,
+            "INVALID": 9
+          },
+          "median_seconds": 4.140999999828637,
+          "sum_request_seconds": 3940.729999998817,
+          "usage_missing": 0,
+          "final_attempt_usage_only": true,
+          "input_tokens": 227008,
+          "output_tokens": 97186,
+          "cache_read_input_tokens": 64,
+          "cache_creation_input_tokens": 0,
+          "billing": null,
+          "billing_note": "Existing Coding Plan; CLI unknown-pricing cost is not provider billing"
+        },
+        "vote": {
+          "requests": 600,
+          "statuses": {
+            "VALID": 561,
+            "INVALID": 39
+          },
+          "median_seconds": 4.382999999914318,
+          "sum_request_seconds": 4729.927999994252,
+          "usage_missing": 0,
+          "final_attempt_usage_only": true,
+          "input_tokens": 201430,
+          "output_tokens": 132590,
+          "cache_read_input_tokens": 14528,
+          "cache_creation_input_tokens": 0,
+          "billing": null,
+          "billing_note": "Existing Coding Plan; CLI unknown-pricing cost is not provider billing"
+        }
+      },
+      "formats": {
+        "single_letter": 2729,
+        "json": 2163,
+        "None": 124
+      },
+      "actual_model_ids_on_valid_records": [
+        "glm-5.3-flash"
+      ]
+    }
+  },
+  "selected_question_overlap": 18,
+  "model_comparison_note": "Selections are model-dependent and do not identify causal model-family differences."
+}
