@@ -1,0 +1,9 @@
+profile,channel,initial_correct,initial_wrong,correct_to_wrong,wrong_to_correct,correct_to_unknown,wrong_to_unknown
+deepseek_official,independent,138,162,47,46,0,0
+deepseek_official,live,138,162,63,62,0,0
+deepseek_official,replay,138,162,61,54,0,0
+deepseek_official,neutral_replay,138,162,60,61,0,0
+glm_zai_agent,independent,132,168,37,61,1,2
+glm_zai_agent,live,132,168,34,72,0,0
+glm_zai_agent,replay,132,168,38,62,0,1
+glm_zai_agent,neutral_replay,132,168,29,67,1,1
