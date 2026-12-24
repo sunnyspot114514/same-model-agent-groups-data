@@ -1,0 +1,16 @@
+{
+  "completed": 16,
+  "ledger_cny_upper": 0.69928384,
+  "groups": {
+    "8192": {
+      "VALID": 7,
+      "TRUNCATED": 1
+    },
+    "32768": {
+      "VALID": 8
+    }
+  },
+  "gold_loaded": false,
+  "primary_effects_inspected": false,
+  "timestamp": "2026-09-29T23:23:41.851524+00:00"
+}
