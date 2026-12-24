@@ -1,0 +1,5 @@
+model,initialization,schema_minus_prompt_effect,ci,bootstrap_ci,ci_method
+qwen,empty,0.0,"[-0.09740582662019492, 0.09740582662019492]","[0.0, 0.0]",zero_unseen_event_support_bound
+qwen,divergent,0.0,"[-0.044444444444444446, 0.044444444444444446]","[-0.044444444444444446, 0.044444444444444446]",block_percentile_bootstrap
+gemma,empty,0.0,"[-0.09740582662019492, 0.09740582662019492]","[0.0, 0.0]",zero_unseen_event_support_bound
+gemma,divergent,0.0,"[-0.09740582662019492, 0.09740582662019492]","[0.0, 0.0]",zero_unseen_event_support_bound
