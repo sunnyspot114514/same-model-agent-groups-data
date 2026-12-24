@@ -1,0 +1,42 @@
+{
+  "scope": "Excluded GLM/DeepSeek interface calibration for the formal deployments: initial answers only; no treatment branches or interaction-effect estimates",
+  "candidate_questions": 42,
+  "initial_draws_per_question": 3,
+  "treatment_branches_run": 0,
+  "included_in_formal_results": false,
+  "latency_definition": "Median elapsed_seconds across all committed call records, including failures and retries; not a controlled latency comparison",
+  "glm_assembly": "The first GLM session produced two responses before a CLI event-assembly fix; they were reassembled from saved events without new calls and counted once. The remaining 124 responses were generated after this transport-only fix.",
+  "data_limit": "Only status, timing and identifiers are distributed here, with HTTP-attempt metadata for DeepSeek only; GLM uses a CLI. Full calibration responses and reasoning streams are not included.",
+  "profiles": {
+    "deepseek_official": {
+      "planned_calls": 126,
+      "recorded_calls": 126,
+      "not_started_calls": 0,
+      "statuses": {
+        "VALID": 126
+      },
+      "median_recorded_call_seconds": 1.327999999979511,
+      "execution_status": "complete",
+      "endpoint_error_attempt_http_statuses": [],
+      "response_models": {
+        "deepseek-flash": 126
+      }
+    },
+    "glm_zai_agent_assembled": {
+      "planned_calls": 126,
+      "recorded_calls": 126,
+      "not_started_calls": 0,
+      "statuses": {
+        "INVALID": 2,
+        "VALID": 124
+      },
+      "median_recorded_call_seconds": 2.4844999999040738,
+      "execution_status": "complete",
+      "endpoint_error_attempt_http_statuses": [],
+      "response_models": {
+        "glm-5.3-flash": 126
+      }
+    }
+  },
+  "records_sha256": "6652b0c384cb58bd9706cb5c78e3eba72dda6e36f45961e511d3dd736101cfd0"
+}
