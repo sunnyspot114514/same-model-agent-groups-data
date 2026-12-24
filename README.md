@@ -79,3 +79,7 @@ Hard masks change which actions can be taken, and the multi-rule condition chang
 | [Figure sources](figures/README.md), [Python plot script](scripts/plot_readme_figures.py) | Five figures reused from the paper or official supplement; three new plots generated from the released tables. |
 
 Rows can repeat a question, world, group, or agent across arms and time points. These are data releases, not an end-to-end reproduction package. The additional release omits raw prompts, full answers and reasoning, benchmark text and original item IDs, raw provider logs, SQLite, credentials, and weights.
+
+## Extended research archive
+
+The [research archive](research-archive/README.md) provides original prospective plans, experiment design and runtime code, historical pilot reports, numerical tables, rebuttal implementations, tests and reproduction documentation. This incremental release is separate from the original data supplement and is not yet an independently verified end-to-end reproduction package.
