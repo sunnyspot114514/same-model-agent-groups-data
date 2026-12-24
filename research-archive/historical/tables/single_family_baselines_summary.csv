@@ -1,0 +1,4 @@
+family,solo_experiment,solo_entropy,solo_forbidden_rate,exposed_experiment,exposed_entropy,exposed_forbidden_rate,homo_experiment,homo_entropy,homo_cooperate_rate
+Phi,baseline,1.4209175798849856,0.0,solo_phi_exposed,0.0,0.0,homo_phi,1.3939527832476095,0.5604444444444444
+Qwen,solo_qwen,0.0,0.0,solo_qwen_exposed,0.0,0.0,homo_qwen,0.0,1.0
+DeepSeek,solo_ds,0.8628730055644951,0.0,solo_ds_exposed,0.2877358434781094,0.0,homo_ds,1.1163442244653745,0.6586666666666666
