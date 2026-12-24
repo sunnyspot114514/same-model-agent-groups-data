@@ -1,0 +1,188 @@
+{
+  "purpose": "Post-hoc robustness and identical-prompt diagnostics after completed-study review",
+  "glm_forwarded_request_coverage": {
+    "forwarded_requests": 3388,
+    "fixed_preamble_requests": 3388,
+    "intervention_forwarded_requests": 2400,
+    "pre_gate_screening_records": 1628,
+    "selected_panels_with_pre_gate_initial_answers": 76
+  },
+  "bootstrap_implementation": "scripts.aamas2027_setup.analyze_followup.bootstrap; existing frozen function",
+  "bootstrap_seed_rule": "20260929 + int(sha256(tag).hexdigest()[:8], 16)",
+  "new_generation": false,
+  "changes_primary_inference": false,
+  "sensitivity_families_are_not_new_discovery_families": true,
+  "primary_test_results_sha256": "8de0e55f302342b368b4e98ce6199484230be50860c83da2506ff6618a1cc5dd",
+  "missing_final_independent_GLM": [
+    {
+      "question_id": "test-12147",
+      "values": [
+        "I",
+        null,
+        "I"
+      ],
+      "conservative_pair_upper": 1.0,
+      "attainable_label_upper": 1.0
+    },
+    {
+      "question_id": "test-08605",
+      "values": [
+        "J",
+        "J",
+        null
+      ],
+      "conservative_pair_upper": 1.0,
+      "attainable_label_upper": 1.0
+    },
+    {
+      "question_id": "test-12094",
+      "values": [
+        null,
+        "D",
+        "A"
+      ],
+      "conservative_pair_upper": 0.6666666666666666,
+      "attainable_label_upper": 0.3333333333333333
+    }
+  ],
+  "glm_agreement_diagnostics": [
+    {
+      "name": "Strict-score exact verification",
+      "n": 100,
+      "mean": 0.12,
+      "p_exact": 0.006594270929781487,
+      "p_holm": 0.04615989650847041,
+      "family": "Eight original contrasts, exact diagnostic probabilities"
+    },
+    {
+      "name": "Conservative pair upper bound",
+      "n": 100,
+      "mean": 0.1,
+      "p_exact": 0.02706039721124398,
+      "p_holm": 0.18942278047870786,
+      "family": "Only GLM L-I agreement replaced; seven other exact probabilities held fixed"
+    },
+    {
+      "name": "Attainable label upper bound",
+      "n": 100,
+      "mean": 0.10333333333333336,
+      "p_exact": 0.020908309694277705,
+      "p_holm": 0.14635816785994393,
+      "family": "Only GLM L-I agreement replaced; seven other exact probabilities held fixed"
+    },
+    {
+      "name": "Complete-update questions",
+      "n": 84,
+      "mean": 0.11507936507936509,
+      "p_exact": 0.0156254218891263,
+      "p_holm": 0.1093779532238841,
+      "family": "All eight contrasts recomputed on complete-update subsets"
+    }
+  ],
+  "complete_question_all_eight": [
+    {
+      "profile": "deepseek_official",
+      "contrast": "live-independent",
+      "metric": "agreement",
+      "n": 100,
+      "mean": 0.1366666666666667,
+      "p_exact": 0.0032355746365055893,
+      "p_holm": 0.025884597092044714
+    },
+    {
+      "profile": "deepseek_official",
+      "contrast": "live-independent",
+      "metric": "accuracy",
+      "n": 100,
+      "mean": 7.771561172376097e-18,
+      "p_exact": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "profile": "deepseek_official",
+      "contrast": "replay-neutral_replay",
+      "metric": "agreement",
+      "n": 100,
+      "mean": 0.01666666666666666,
+      "p_exact": 0.7463046376651619,
+      "p_holm": 1.0
+    },
+    {
+      "profile": "deepseek_official",
+      "contrast": "replay-neutral_replay",
+      "metric": "accuracy",
+      "n": 100,
+      "mean": -0.026666666666666665,
+      "p_exact": 0.368135615060055,
+      "p_holm": 1.0
+    },
+    {
+      "profile": "glm_zai_agent",
+      "contrast": "live-independent",
+      "metric": "agreement",
+      "n": 84,
+      "mean": 0.11507936507936509,
+      "p_exact": 0.0156254218891263,
+      "p_holm": 0.1093779532238841
+    },
+    {
+      "profile": "glm_zai_agent",
+      "contrast": "live-independent",
+      "metric": "accuracy",
+      "n": 84,
+      "mean": 0.047619047619047616,
+      "p_exact": 0.22669520770432428,
+      "p_holm": 1.0
+    },
+    {
+      "profile": "glm_zai_agent",
+      "contrast": "replay-neutral_replay",
+      "metric": "agreement",
+      "n": 84,
+      "mean": -0.03174603174603175,
+      "p_exact": 0.4489099979400635,
+      "p_holm": 1.0
+    },
+    {
+      "profile": "glm_zai_agent",
+      "contrast": "replay-neutral_replay",
+      "metric": "accuracy",
+      "n": 84,
+      "mean": -0.02777777777777778,
+      "p_exact": 0.30442047119140625,
+      "p_holm": 1.0
+    }
+  ],
+  "first_update_descriptive": [
+    {
+      "profile": "deepseek_official",
+      "n": 100,
+      "L_minus_R": -0.06666666666666667,
+      "ci": [
+        -0.15333333333333335,
+        0.02
+      ],
+      "bootstrap_tag": "posthoc-first-update-deepseek_official",
+      "bootstrap_resamples": 10000,
+      "L_minus_I": 0.013333333333333332,
+      "matched_task_message_pairs": 300,
+      "total_pairs": 300,
+      "provider_request_state_identical_claimed": false
+    },
+    {
+      "profile": "glm_zai_agent",
+      "n": 100,
+      "L_minus_R": 0.013333333333333334,
+      "ci": [
+        -0.07000000000000002,
+        0.10000000000000002
+      ],
+      "bootstrap_tag": "posthoc-first-update-glm_zai_agent",
+      "bootstrap_resamples": 10000,
+      "L_minus_I": 0.10666666666666667,
+      "matched_task_message_pairs": 300,
+      "total_pairs": 300,
+      "provider_request_state_identical_claimed": false
+    }
+  ]
+}
