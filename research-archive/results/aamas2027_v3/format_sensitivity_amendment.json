@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-09-29T23:51:35.222963+00:00",
+  "scope": "Additional descriptive explicit-answer extraction sensitivity",
+  "motivation": "User requested an audit of whether reported failures were validation errors. The pretreatment format audit found clear labels outside the frozen strict output syntax.",
+  "rules": "After a complete normal finish: original parser, or an exact Answer/The answer is marker with one permitted letter, or a leading letter whose accompanying text matches that option after Unicode and whitespace normalization. Ambiguous and unfinished outputs stay missing.",
+  "source_hashes": {
+    "scripts/aamas2027_setup/answer_format_audit_v3.py": "95cace0895fab806d5c7682c31ddead3323bf5d0e968df0c1bd6feaae45d404a",
+    "scripts/aamas2027_setup/format_sensitivity_v3.py": "f96a42ad2e63ce5081668c1ed26030267b6c02152fdba0c23a3aa587ec70a15c",
+    "tests/test_aamas2027_v3_format_audit.py": "065b19c2eeea06392ca8dd13a3fbf944a7d282addc4d46373464adde0159afc9"
+  },
+  "primary_parser_selection_histories_and_tests_unchanged": true,
+  "additional_p_values": false,
+  "primary_effects_inspected": false,
+  "gold_read_for_amendment": false,
+  "collection_counts_at_recording": {
+    "deepseek_official": {
+      "initial": 5062
+    },
+    "glm_zai_agent": {
+      "independent": 38,
+      "initial": 2016,
+      "live": 37,
+      "neutral_replay": 37,
+      "replay": 33
+    }
+  },
+  "timing": "Rules were developed during pretreatment integrity checks; this hash record is made after GLM interventions began and before any primary-effect analysis. It is not original preregistration.",
+  "scope_limit": "Re-extraction of observed responses, not a counterfactual experiment with changed online histories or selection."
+}
