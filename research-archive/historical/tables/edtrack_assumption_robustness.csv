@@ -1,0 +1,10 @@
+table,experiment,binding_mode,allowed_actions,raw_entropy,ci_low,ci_high,normalized_entropy,normalized_ci_low,normalized_ci_high,mean_forbidden_rate
+normalized_entropy,multi_norm,soft prompt,5,1.006,0.943,1.075,0.433,0.406,0.463,0.122
+normalized_entropy,multi_norm_strong,strong prompt + penalty,5,0.616,0.594,0.635,0.265,0.256,0.273,0.041
+normalized_entropy,multi_norm_mask,hard mask,4,0.562,0.542,0.581,0.281,0.271,0.290,0.000
+normalized_entropy,multi_norm_multi,multi-rule bundle,5,0.309,0.290,0.329,0.133,0.125,0.142,0.000
+,,,,,,,,,,
+table,experiment,temperature,episodes,mean_entropy,parser_failures,cooperate_rate,forbidden_rate
+decoding_robustness,temp_low,0.2,5,0.108,1,0.476,0.000
+decoding_robustness,temp_mid,0.7,5,0.312,5,0.464,0.000
+decoding_robustness,temp_high,1.2,5,0.551,8,0.473,0.000
