@@ -1,0 +1,13 @@
+profile,channel,calls,ledger_cny_upper,prompt_tokens,completion_tokens
+deepseek_official,initial,5376,45.82627472,1671354,5310634
+deepseek_official,independent,600,11.86501808,195582,1449410
+deepseek_official,live,600,12.80400948,205182,1567700
+deepseek_official,replay,600,12.87367024,205182,1577282
+deepseek_official,neutral_replay,600,13.628496160000001,205182,1669295
+deepseek_official,vote,600,12.38399272,193482,1518596
+glm_zai_agent,initial,2016,0.0,650636,188648
+glm_zai_agent,independent,600,0.0,217273,101531
+glm_zai_agent,live,600,0.0,221426,97885
+glm_zai_agent,replay,600,0.0,212446,94892
+glm_zai_agent,neutral_replay,600,0.0,227008,97186
+glm_zai_agent,vote,600,0.0,201430,132590
