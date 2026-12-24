@@ -1,0 +1,93 @@
+{
+  "post_launch_diagnostic": true,
+  "additional_significance_tests": false,
+  "scope": "Re-extract explicit labels from already observed final text; selection and actual peer histories stay unchanged. Not a counterfactual rerun with a different online parser.",
+  "profiles": {
+    "deepseek_official": {
+      "extraction_rules": {
+        "original_parser": 8196,
+        "unfinished_or_missing": 180
+      },
+      "additional_labels_by_channel": {},
+      "same_selected_sample": true,
+      "contrasts": [
+        {
+          "contrast": "live-independent",
+          "metric": "agreement",
+          "n": 100,
+          "strict_mean": 0.1366666666666667,
+          "explicit_mean": 0.1366666666666667
+        },
+        {
+          "contrast": "live-independent",
+          "metric": "accuracy",
+          "n": 100,
+          "strict_mean": 6.661338147750939e-18,
+          "explicit_mean": 6.661338147750939e-18
+        },
+        {
+          "contrast": "replay-neutral_replay",
+          "metric": "agreement",
+          "n": 100,
+          "strict_mean": 0.01666666666666667,
+          "explicit_mean": 0.01666666666666667
+        },
+        {
+          "contrast": "replay-neutral_replay",
+          "metric": "accuracy",
+          "n": 100,
+          "strict_mean": -0.026666666666666665,
+          "explicit_mean": -0.026666666666666665
+        }
+      ]
+    },
+    "glm_zai_agent": {
+      "extraction_rules": {
+        "original_parser": 4892,
+        "letter_and_exact_option": 106,
+        "endpoint_error_retained": 6,
+        "unfinished_or_missing": 1,
+        "explicit_answer_marker": 1,
+        "unresolved_format_or_conflict": 10
+      },
+      "additional_labels_by_channel": {
+        "vote": 38,
+        "initial": 50,
+        "neutral_replay": 7,
+        "independent": 10,
+        "replay": 2
+      },
+      "same_selected_sample": true,
+      "contrasts": [
+        {
+          "contrast": "live-independent",
+          "metric": "agreement",
+          "n": 100,
+          "strict_mean": 0.12000000000000002,
+          "explicit_mean": 0.11666666666666668
+        },
+        {
+          "contrast": "live-independent",
+          "metric": "accuracy",
+          "n": 100,
+          "strict_mean": 0.05000000000000001,
+          "explicit_mean": 0.05000000000000001
+        },
+        {
+          "contrast": "replay-neutral_replay",
+          "metric": "agreement",
+          "n": 100,
+          "strict_mean": -0.030000000000000006,
+          "explicit_mean": -0.04333333333333334
+        },
+        {
+          "contrast": "replay-neutral_replay",
+          "metric": "accuracy",
+          "n": 100,
+          "strict_mean": -0.04333333333333334,
+          "explicit_mean": -0.04333333333333334
+        }
+      ]
+    }
+  }
+}
