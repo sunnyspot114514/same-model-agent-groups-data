@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "panels_recomputed": 1800,
+  "cell_means_verified": 18,
+  "primary_contrasts_verified": 8,
+  "holm_verified": true,
+  "exact_p_checks_are_validation_only": true,
+  "reported_inference_keeps_frozen_tests": true,
+  "p_checks": [
+    {
+      "profile": "deepseek_official",
+      "contrast": "live-independent",
+      "metric": "agreement",
+      "reported_p": 0.0034199658003419967,
+      "exact_discrete_signflip_p_for_verification": 0.0032355746365055893,
+      "mc_check_tolerance": 0.0010875147560844766
+    },
+    {
+      "profile": "deepseek_official",
+      "contrast": "live-independent",
+      "metric": "accuracy",
+      "reported_p": 1.0,
+      "exact_discrete_signflip_p_for_verification": 1.0,
+      "mc_check_tolerance": 7.000000000000001e-05
+    },
+    {
+      "profile": "deepseek_official",
+      "contrast": "replay-neutral_replay",
+      "metric": "agreement",
+      "reported_p": 0.7456825431745683,
+      "exact_discrete_signflip_p_for_verification": 0.7463046376651619,
+      "mc_check_tolerance": 0.0082659220664483
+    },
+    {
+      "profile": "deepseek_official",
+      "contrast": "replay-neutral_replay",
+      "metric": "accuracy",
+      "reported_p": 0.36651633483665164,
+      "exact_discrete_signflip_p_for_verification": 0.368135615060055,
+      "mc_check_tolerance": 0.009160969469645695
+    },
+    {
+      "profile": "glm_zai_agent",
+      "contrast": "live-independent",
+      "metric": "agreement",
+      "reported_p": 0.0064199358006419936,
+      "exact_discrete_signflip_p_for_verification": 0.006594270929781487,
+      "mc_check_tolerance": 0.0015456702599995242
+    },
+    {
+      "profile": "glm_zai_agent",
+      "contrast": "live-independent",
+      "metric": "accuracy",
+      "reported_p": 0.14763852361476384,
+      "exact_discrete_signflip_p_for_verification": 0.14717152656373855,
+      "mc_check_tolerance": 0.006731930124580994
+    },
+    {
+      "profile": "glm_zai_agent",
+      "contrast": "replay-neutral_replay",
+      "metric": "agreement",
+      "reported_p": 0.45589544104558954,
+      "exact_discrete_signflip_p_for_verification": 0.4587184195406735,
+      "mc_check_tolerance": 0.009464443357560552
+    },
+    {
+      "profile": "glm_zai_agent",
+      "contrast": "replay-neutral_replay",
+      "metric": "accuracy",
+      "reported_p": 0.08627913720862791,
+      "exact_discrete_signflip_p_for_verification": 0.08536076545715332,
+      "mc_check_tolerance": 0.005311579940355514
+    }
+  ]
+}
