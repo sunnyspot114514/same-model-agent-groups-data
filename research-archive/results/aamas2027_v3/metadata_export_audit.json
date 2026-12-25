@@ -1,0 +1,15 @@
+{
+  "format": "metadata_only_v1",
+  "mode": "audit-only",
+  "data_files_published": false,
+  "profiles": {
+    "deepseek_official": {
+      "records": 8376,
+      "derived_sha256": "0fa2d7f9c46a9d53f4f84959e9734248862c7e0cf91d49019222cd02757cb15b"
+    },
+    "glm_zai_agent": {
+      "records": 5016,
+      "derived_sha256": "d47af2b7759f909840ddf9163c63898cafa407d5efc0299f030a9941f912e10a"
+    }
+  }
+}
